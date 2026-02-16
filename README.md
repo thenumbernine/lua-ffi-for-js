@@ -9,3 +9,14 @@ I got rid of it in favor of an emscripten-based [C FFI drop-in library](https://
 I can't vouch for it, I forget what features it has, looks like it is missing bitfields.
 
 It's here for educational purposes.
+
+# problems still:
+
+- Missing references
+- Missing bitfields
+- Missing `$` type arguments
+- Missing `__new` metamethod
+- Missing function pointers
+- Missing const
+- Missing volatile
+- Missing library support
